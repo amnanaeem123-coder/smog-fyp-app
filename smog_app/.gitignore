@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.csv
+*.h5
+
+# Flutter default ignores
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# VS Code
+.vscode/
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Large data files
+FYP_Dataset/
+*.png
+*.html
